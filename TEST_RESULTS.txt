@@ -1,0 +1,15 @@
+✔ all counts: no lost/duplicate dice; final bounds; exact group count (44.833963ms)
+✔ success, failure, raw six and modifier (0.626105ms)
+✔ sum modifier applied once (0.109543ms)
+✔ remove and selective reroll (0.277474ms)
+✔ random bounds (9.936482ms)
+✔ manifest and scoped resources (1.561373ms)
+✔ service worker installs all assets and serves cached offline request; only own cache deleted (4.65124ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 208.502922
